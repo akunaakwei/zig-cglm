@@ -1,0 +1,17 @@
+.{
+    .name = .cglm,
+    .version = "0.9.6",
+    .minimum_zig_version = "0.16.0",
+    .dependencies = .{
+        .cglm = .{
+            .url = "https://github.com/recp/cglm/archive/refs/tags/v0.9.6.tar.gz",
+            .hash = "N-V-__8AAGApJACv6OGRSLZEdwbH9P68sV3B96LAZsZ21_4C",
+        },
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "LICENSE",
+    },
+    .fingerprint = 0xbf04631af0e94214,
+}
